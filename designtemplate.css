@@ -17,9 +17,8 @@ a {
   font-size: 20px;
 }
 div {
-
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  border: 4px red;
+  border: 2px solid darkred;
 }
 
