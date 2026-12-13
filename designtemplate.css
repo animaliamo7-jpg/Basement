@@ -8,12 +8,10 @@ h1 {
 }
 p {
   color: black;
-  font-size: 150%;
+  font-size: 15px;
 }
 a {
-  color: darkblue;
-  font-size: 150%;
+  
+  font-size: 15px;
 }
-div {
-border: 4px: green;
-}
+
