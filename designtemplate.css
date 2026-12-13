@@ -1,6 +1,6 @@
 body {
 
-background-image: url("HoloDoribrick.png");
+background-image: url("images/holodoribricks.png");
   background-size: cover;
 }
 h1 {
@@ -15,5 +15,5 @@ a {
   font-size: 150%;
 }
 div {
-border: 4px: red;
+border: 4px: green;
 }
