@@ -7,6 +7,27 @@
 <body>
 <h1>find out your luck for the comming year </h1>
 <p>gacha gacha adventure, <br> note to self check how to do this-sh</p>
+
+<p id="output">Click the button.</p>
+<button onclick="generate()">Generate</button>
+
+<script>
+function generate() {
+  const n = Math.floor(Math.random() * 100) + 1;
+  let label;
+
+  if (n <= 20)      label = "Low";
+  else if (n <= 40) label = "Medium";
+  else if (n <= 60) label = "High";
+  else if (n <= 80) label = "Peak";
+  else              label = "S";
+
+  document.getElementById('output').innerText = n + " — " + label;
+}
+</script>
+
+  
+<br><br>
 <a href="index.html">landing page</a>
 </body>
 </html>
