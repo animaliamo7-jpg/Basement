@@ -1,6 +1,6 @@
 body {
 
-background-image: url("../Assets/Bricks.png");
+background-image: url("..\Assets\Bricks.PNG");
   background-size: cover;
 }
 h1 {
@@ -21,4 +21,4 @@ div {
   grid-template-columns: 1fr 1fr 1fr;
   border: 4px red;
 }
-}
+
