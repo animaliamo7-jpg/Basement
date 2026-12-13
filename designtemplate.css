@@ -1,6 +1,6 @@
 body {
 
-  background-image:HoloDoribrick.png;
+  background-image:url('HoloDoribrick.png');
 }
 h1 {
   color: black;
