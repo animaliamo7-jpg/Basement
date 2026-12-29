@@ -77,7 +77,7 @@ a {
 
 
 
-.menu {
+.menuA {
     background-image: url("Assets/Wood4.jpg");
     background-size: cover;
     background-position: center;
@@ -93,7 +93,7 @@ a {
     margin: 0;
     padding: 5px 15px;
 
-    gap: 15px;
+    gap: 5px;
 }
 .menu-image {
     width: 10%;
@@ -101,7 +101,50 @@ a {
     object-fit: contain;
 }
 
+.menuA-square {
+    width: 50%;
+    aspect-ratio: 1 / 1;
+    height: auto;
 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 5%;
+}
+
+.menuA-square .menu-image {
+    width: 60%;
+    height: 50%;
+    object-fit: contain;
+}
+
+.square-menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1%;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.square-menu .link-container {
+    width: 49%;
+    max-width: 49%;
+    min-width: 0;
+}
+
+
+.menuA-square .menu-image {
+    order: 1;
+}
+
+.menuA-square h2 {
+    order: 2;
+}
 .link-container {
     display: block;
     width: fit-content;
@@ -139,7 +182,7 @@ a {
         font-size: 1rem;
     }
 
-    .menu {
+    .menuA {
         width: 95%;
     }
 	.menu-image {
@@ -194,16 +237,46 @@ a {
         font-size: 0.95rem;
     }
 
-.menu {
+.menuA {
     width: fit-content;
-    max-width: 90%;
+    max-width: 99%;
 
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
 
     padding: 10px;
     gap: 5px;
 }
+
+.square-menu .menuA-square {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+
+    padding: 1%;
+    gap: 0;
+}
+
+.square-menu .menuA-square {
+  
+    line-height: 1.2;
+    margin: 0;
+    text-align: center;
+}
+
+.square-menu .menuA-square .menu-image {
+    width: 65%;
+    height: 70%;
+    max-height: 55%;
+    object-fit: contain;
+    flex-shrink: 1;
+}
+
 .menu-image {
     width: 30%;
     height: auto;
@@ -216,7 +289,8 @@ a {
 }
 
 .dfltimg {
-    max-width: 80%;
+    max-width: 75%;
 }
+
 
 }
