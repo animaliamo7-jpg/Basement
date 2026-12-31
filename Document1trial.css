@@ -78,8 +78,8 @@ a {
 
 
 .menuA {
-    background-image: url("Assets/Wood4.jpg");
-    background-size: cover;
+    background-image: url("Assets/plank wide2.png");
+    background-size: 100% 100%;
     background-position: center;
 
     display: flex;
@@ -96,12 +96,16 @@ a {
     gap: 5px;
 }
 .menu-image {
-    width: 10%;
+    width: 15%;
     height: auto;
     object-fit: contain;
 }
 
 .menuA-square {
+
+ background-image: url("Assets/plank2.png");
+    background-size: 100% 100%;
+    background-position: center;
     width: 50%;
     aspect-ratio: 1 / 1;
     height: auto;
